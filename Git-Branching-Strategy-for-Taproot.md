@@ -3,7 +3,7 @@
 * `staging🔒` branch - aka testing branch, this is used to collect new features and bug fixes from `feature` to be reviewed and approved
 * `release` branch - self-explanatory, this is used to prepare for a new production release based off `staging`, it'll be merged into `main`
 * `feature` branch - aka `dev` branch, this is based off `staging` and used to develop new features or fix bugs to be merged back into `staging`
-* `hotfix` branch - only used for emergencies, is based off the latest `release` and used to quickly fix a critical issue in production to be merged back into both `main` then `staging`
+* `hotfix` branch - only used for emergencies, is based off the latest `release` and used to quickly fix a critical issue in production to be merged back into `main` then `staging`
 
 ### Sample flow:
 1. `staging` >> `feature/faq-page` (basing)
