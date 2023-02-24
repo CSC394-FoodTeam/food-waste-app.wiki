@@ -14,6 +14,6 @@
 6. `main` << `hotfix-1.0.0-beta.1` (merging) *
 7. `staging` << `main` (merging)
 
-_* Should be tagged for release_
+_* Should be 'tagged' for release_
 
 **TL;DR:** `main` << `release/v1.0.0-beta` << `staging` << `feature/faq-page`
