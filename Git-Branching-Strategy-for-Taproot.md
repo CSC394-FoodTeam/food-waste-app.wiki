@@ -9,9 +9,9 @@
 1. `staging` >> `feature/faq-page` (basing)
 2. `staging` << `feature/faq-page` (merging)
 3. `staging` >> `release/v1.0.0-beta` (basing)
-3. `main` << `release/v1.0.0-beta` (merging)*
+3. `main` << `release/v1.0.0-beta` (merging*)
 4. `release/v1.0.0-beta` >> `hotfix-1.0.0-beta.1` (basing)
-4. `main` << `hotfix-1.0.0-beta.1` (merging)*
+4. `main` << `hotfix-1.0.0-beta.1` (merging*)
 4. `staging` << `main` (merging)
 
 _* Should be tagged for release_
