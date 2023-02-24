@@ -1,0 +1,14 @@
+### Our Git flow branching model!
+* `main` branch - aka production branch, this should always remain clean and available for deployment
+* `staging` branch - self-explanatory, this is used to collect new features and bug fixes from `feature` to be reviewed and approved
+* `release` branch - aka testing branch, this is used to prepare for a new production release based off `staging`, it'll be merged into `main`
+* `feature` branch - aka dev branch, this is based off `staging` and used to develop new features or fix bugs to be merged back into `staging`
+
+### Sample flow:
+1. `staging` >> `feature/faq-page` (basing)
+2. `staging` << `feature/faq-page` (merging)
+3. `staging` >> `release/v1.0.0-beta` (basing)
+3. `main` << `release/v1.0.0-beta` (merging)
+4. `staging` << `main` (merging)
+
+**TL;DR:** `main` << `release/v1.0.0-beta` << `staging` << `feature/faq-page`
