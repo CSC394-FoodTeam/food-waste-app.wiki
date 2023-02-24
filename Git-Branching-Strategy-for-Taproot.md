@@ -2,7 +2,7 @@
 * `main🔒` branch - aka production branch, this should always remain stable, clean, and available for deployment
 * `staging🔒` branch - self-explanatory, this is used to collect new features and bug fixes from `feature` to be reviewed and approved
 * `release` branch - aka testing branch, this is used to prepare for a new production release based off `staging`, it'll be merged into `main`
-* `feature`/`dev` branch - aka dev branch, this is based off `staging` and used to develop new features or fix bugs to be merged back into `staging`
+* `feature` or `dev` branch - aka dev branch, this is based off `staging` and used to develop new features or fix bugs to be merged back into `staging`
 
 ### Sample flow:
 1. `staging` >> `feature/faq-page` (basing)
