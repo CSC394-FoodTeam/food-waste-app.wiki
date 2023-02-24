@@ -11,4 +11,4 @@
 3. `main` << `release/v1.0.0-beta` (merging)
 4. `staging` << `main` (merging)
 
-* TL;DR: `main` << `release/v1.0.0-beta` << `staging` << `feature/faq-page`
+**TL;DR:** `main` << `release/v1.0.0-beta` << `staging` << `feature/faq-page`
